@@ -1,0 +1,6 @@
+{
+  "name": "배움터 — 학습 상담 챗봇",
+  "description": "학습 과정에서 생기는 고민이나 궁금한 점을 챗봇과 대화하며 차분히 정리하는 배움터 학습 상담 웹 서비스입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
